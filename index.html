@@ -42,29 +42,7 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="preload" href="/assets/fonts/SpaceGrotesk-500.woff2" as="font" type="font/woff2" crossorigin />
     <title>작공방(雀攻房) | 초중급자를 위한 리치 마작 학습기 / 立直麻雀学習ツール</title>
-    <style>
-      /* 정적 SEO 본문은 크롤러용 — 인라인으로 즉시 화면 밖에 숨겨 부팅 전 깜빡임(FOUC) 방지.
-         display:none 대신 visually-hidden이라 크롤러/스크린리더는 읽음.
-
-         ⚠ **`font-family`를 시스템 서체로 못 박는다**(2026-08-28). 이 블록엔 ko·ja 문단이
-         통째로 들어 있고, `display:none`이 아니라 «클립»이라 브라우저가 실제로 그린다 —
-         그래서 본문 서체를 상속하면 **영어 화면도 CJK 서체 396,732 B를 받았다**
-         (실측: `qa/font-transfer.mjs`). 1×1로 잘린 자리라 자형이 아무에게도 안 보이고,
-         크롤러는 텍스트 노드를 읽지 서체를 읽지 않으므로 **SEO 계약은 무접촉**이다. */
-      .seo-intro {
-        font-family: system-ui, sans-serif;
-        position: absolute;
-        width: calc(1 * var(--desktop-px, 1px));
-        height: calc(1 * var(--desktop-px, 1px));
-        margin: calc(-1 * var(--desktop-px, 1px));
-        padding: 0;
-        border: 0;
-        overflow: hidden;
-        clip: rect(0 0 0 0);
-        clip-path: inset(50%);
-        white-space: nowrap;
-      }
-    </style>
+    <style>.seo-intro{width:calc(1 * var(--desktop-px,1px));height:calc(1 * var(--desktop-px,1px));margin:calc(-1 * var(--desktop-px,1px));clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0;padding:0;font-family:system-ui,sans-serif;position:absolute;overflow:hidden}</style>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -105,18 +83,12 @@
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
       }
     </script>
-    <style data-desktop-density="">:root {
-    --desktop-px: clamp(1px, calc(0.200000px + min(0.041666666666666664vw, 0.07407407407407407vh)), 4px);
-    font-size: clamp(100%, calc(20.000000% + min(0.6666666666666666vw, 1.1851851851851851vh)), 400%);
-  }</style>
-    <script type="module" crossorigin src="/assets/main-Lk2FrPJg.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/save-location-BhVO-URI.js">
-    <link rel="modulepreload" crossorigin href="/assets/assist-discard-DKFRilaS.js">
-    <link rel="modulepreload" crossorigin href="/assets/src-s07loQ__.js">
-    <link rel="modulepreload" crossorigin href="/assets/tokens-Bz01FC_4.js">
-    <link rel="modulepreload" crossorigin href="/assets/brand-files-BximSdUT.js">
-    <link rel="modulepreload" crossorigin href="/assets/help-bubble-position-BNFgtN6J.js">
-    <link rel="modulepreload" crossorigin href="/assets/number-field-B1jiaZkf.js">
+    <style data-desktop-density="">:root{--desktop-px:clamp(1px, calc(.2px + min(.0416667vw, .0740741vh)), 4px);font-size:clamp(100%,20% + min(.666667vw,1.18519vh),400%)}</style>
+    <script type="module" crossorigin src="/assets/main-tMsorPFl.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/save-location-PmLP7xgY.js">
+    <link rel="modulepreload" crossorigin href="/assets/tokens-CU7TFNgD.js">
+    <link rel="modulepreload" crossorigin href="/assets/help-bubble-position-B9dHIUfl.js">
+    <link rel="modulepreload" crossorigin href="/assets/number-field-CMUuYtc5.js">
     <link rel="stylesheet" crossorigin href="/assets/save-location-DSH6K3yw.css">
     <link rel="stylesheet" crossorigin href="/assets/tokens-UaQaJhzT.css">
     <link rel="stylesheet" crossorigin href="/assets/main-D5s2cI0b.css">
