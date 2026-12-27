@@ -288,6 +288,150 @@
     "url": "/assets/character-expressions/busan-yuna/call.webp"
   },
   {
+    "id": "denmark-astrid",
+    "expression": "greet",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "046058770c4bdefeac74e7631c03f7d31184975da63530aa659e489f0bb91ff0",
+    "url": "/assets/character-expressions/denmark-astrid/greet.webp"
+  },
+  {
+    "id": "denmark-astrid",
+    "expression": "riichi",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "fdeb72fdcc860343b1f893375312c0ac5c37075cd228de6813c73f3307b721a8",
+    "url": "/assets/character-expressions/denmark-astrid/riichi.webp"
+  },
+  {
+    "id": "denmark-astrid",
+    "expression": "win",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "81913e2d9bffd9de25f56b077ba07c8f06feaf5a32e5cfc44dcb91d852ce2c6a",
+    "url": "/assets/character-expressions/denmark-astrid/win.webp"
+  },
+  {
+    "id": "denmark-astrid",
+    "expression": "deal-in",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "8b91a6007229d324ee0f23ffc3f577040dc63894cc806eb6d8ba6c2b4b9d5b07",
+    "url": "/assets/character-expressions/denmark-astrid/deal-in.webp"
+  },
+  {
+    "id": "denmark-astrid",
+    "expression": "danger",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "05af56faac2acbd5c2340589a06b73ce87f3796628bdd59945b3d9233dfa807b",
+    "url": "/assets/character-expressions/denmark-astrid/danger.webp"
+  },
+  {
+    "id": "denmark-astrid",
+    "expression": "call",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "b92dba0fc790192ac4f252772032131a163acd8e1b7a2539fd8f13158739900f",
+    "url": "/assets/character-expressions/denmark-astrid/call.webp"
+  },
+  {
+    "id": "denmark-ian",
+    "expression": "greet",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "d817e9d0e1bfaf728993eef9aff7b9fdbac2a84e0191a18873dc053434484452",
+    "url": "/assets/character-expressions/denmark-ian/greet.webp"
+  },
+  {
+    "id": "denmark-ian",
+    "expression": "riichi",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "0038776079e5e3d983e6e3d69db2de9db77a8d2c045229e9086d688ff55b882a",
+    "url": "/assets/character-expressions/denmark-ian/riichi.webp"
+  },
+  {
+    "id": "denmark-ian",
+    "expression": "win",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "c3762b884eb7efe0405e8f55880620c41783660e73a2874376d5531e91bf0080",
+    "url": "/assets/character-expressions/denmark-ian/win.webp"
+  },
+  {
+    "id": "denmark-ian",
+    "expression": "deal-in",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "c0fb7d39a0fa6ef6b0e672cd41de2c2643e35545b6b2f2bd5fb3e8fb1a4ff02e",
+    "url": "/assets/character-expressions/denmark-ian/deal-in.webp"
+  },
+  {
+    "id": "denmark-ian",
+    "expression": "danger",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "288503536376f5e450b08a10969f7b0dcdab6022dce2debe5a494378ca3b7a0f",
+    "url": "/assets/character-expressions/denmark-ian/danger.webp"
+  },
+  {
+    "id": "denmark-ian",
+    "expression": "call",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "fcfbd0f8658b91b6159b27cdc4191df2fb824df606edcd542713935564c8765d",
+    "url": "/assets/character-expressions/denmark-ian/call.webp"
+  },
+  {
+    "id": "denmark-luca",
+    "expression": "greet",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "19e47c25e1608d607aa12cce6101c5bbf7855f8ffd0bf5259f231e0f02ffb2a5",
+    "url": "/assets/character-expressions/denmark-luca/greet.webp"
+  },
+  {
+    "id": "denmark-luca",
+    "expression": "riichi",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "0bfa3893349b4ad8a3cb4b9cc3feb1b8eab94805189717fb42b5057e713fc523",
+    "url": "/assets/character-expressions/denmark-luca/riichi.webp"
+  },
+  {
+    "id": "denmark-luca",
+    "expression": "win",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "7bf3e95ad9c3f6fd734d419579d4987af8c96b9e3975321410fbb9c28dd4e364",
+    "url": "/assets/character-expressions/denmark-luca/win.webp"
+  },
+  {
+    "id": "denmark-luca",
+    "expression": "deal-in",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "ad6a5ff33930f285076de9cd3f6739ea4fb496bbff59204813a8ff0ea77c78b1",
+    "url": "/assets/character-expressions/denmark-luca/deal-in.webp"
+  },
+  {
+    "id": "denmark-luca",
+    "expression": "danger",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "a8d2c47dc62383ab5722ffc44f217d19d3dfc4d967681776d5a9d617e50f0c13",
+    "url": "/assets/character-expressions/denmark-luca/danger.webp"
+  },
+  {
+    "id": "denmark-luca",
+    "expression": "call",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "bb10fd1dc89d35a913d7e1bc9ea378b0cf298c14f238d88c87baf052cc7ff902",
+    "url": "/assets/character-expressions/denmark-luca/call.webp"
+  },
+  {
     "id": "incheon-ara",
     "expression": "greet",
     "width": 1024,
@@ -1198,6 +1342,150 @@
     "height": 1536,
     "sourceSha256": "7a882be3c2063178fc1323f8b521f5d206648a8355a334312af7f1f30bd74806",
     "url": "/assets/character-expressions/seoul-sora/call.webp"
+  },
+  {
+    "id": "shanghai-chenhao",
+    "expression": "greet",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "48e72a4bcb919d781ea108974e2ccc5c8b22969f0cdd90c8cf0f61c198f95b61",
+    "url": "/assets/character-expressions/shanghai-chenhao/greet.webp"
+  },
+  {
+    "id": "shanghai-chenhao",
+    "expression": "riichi",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "f561a2d23e9fd8a6b688accf878a60c71721cf9d37f48e9f2d242673732cada8",
+    "url": "/assets/character-expressions/shanghai-chenhao/riichi.webp"
+  },
+  {
+    "id": "shanghai-chenhao",
+    "expression": "win",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "d8e3bab3e1aa5244fbb52bbdc3c88a1bfdda176f599d0718a7eedc17d6832b66",
+    "url": "/assets/character-expressions/shanghai-chenhao/win.webp"
+  },
+  {
+    "id": "shanghai-chenhao",
+    "expression": "deal-in",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "d32f773d6b37e636426fe826e83ece36c7f695adc44d176aec2f72ddad963c1b",
+    "url": "/assets/character-expressions/shanghai-chenhao/deal-in.webp"
+  },
+  {
+    "id": "shanghai-chenhao",
+    "expression": "danger",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "f73beaf0002050c3ace8b83e12478f3b3f5c3c6f84db34967da3a1c8a11c4237",
+    "url": "/assets/character-expressions/shanghai-chenhao/danger.webp"
+  },
+  {
+    "id": "shanghai-chenhao",
+    "expression": "call",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "b65fb5770702504fa266dad89fc8f54ffcf0941ee64a7e3700aa1d23f28dc6e9",
+    "url": "/assets/character-expressions/shanghai-chenhao/call.webp"
+  },
+  {
+    "id": "shanghai-linyue",
+    "expression": "greet",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "56804960d672e58376f423062a3a626a79dafcfa836dc7bd875e4b20d5cc22d4",
+    "url": "/assets/character-expressions/shanghai-linyue/greet.webp"
+  },
+  {
+    "id": "shanghai-linyue",
+    "expression": "riichi",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "15a02a6db6d1fc73d2bb9b08589b82ca25e464f54f6639721044ee7bb146c5a6",
+    "url": "/assets/character-expressions/shanghai-linyue/riichi.webp"
+  },
+  {
+    "id": "shanghai-linyue",
+    "expression": "win",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "64923595a8a16249abb228c86adf4010bf81904e3dbebd4e6fb92ad4dc9490a1",
+    "url": "/assets/character-expressions/shanghai-linyue/win.webp"
+  },
+  {
+    "id": "shanghai-linyue",
+    "expression": "deal-in",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "5b838e614e75c037eb544e8aaadda0d5950b1d721d66ca3b7dd6e5dc7d7c6746",
+    "url": "/assets/character-expressions/shanghai-linyue/deal-in.webp"
+  },
+  {
+    "id": "shanghai-linyue",
+    "expression": "danger",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "6f48a6c652fa8eb4553a4aebdda844e0b5874665f2b692958bc3497b1546fc1a",
+    "url": "/assets/character-expressions/shanghai-linyue/danger.webp"
+  },
+  {
+    "id": "shanghai-linyue",
+    "expression": "call",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "8956ee7a60028b49d03088b813310094b90c2b4b08549d85aea84148d9db0cf1",
+    "url": "/assets/character-expressions/shanghai-linyue/call.webp"
+  },
+  {
+    "id": "shanghai-priya",
+    "expression": "greet",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "89e4a5ca54b59eb492a51a3fe4a4eb557b6cf4a33e04951efee8dada04b66db0",
+    "url": "/assets/character-expressions/shanghai-priya/greet.webp"
+  },
+  {
+    "id": "shanghai-priya",
+    "expression": "riichi",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "e4df5f816616b46b4bde899a7ab423f02ba084d0edf09eb30479abd94fc5c625",
+    "url": "/assets/character-expressions/shanghai-priya/riichi.webp"
+  },
+  {
+    "id": "shanghai-priya",
+    "expression": "win",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "72c33442b90a71f488a8dd59d22ee210b46da58bbd314e590eed28cb8b2ec3b2",
+    "url": "/assets/character-expressions/shanghai-priya/win.webp"
+  },
+  {
+    "id": "shanghai-priya",
+    "expression": "deal-in",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "990b815ebd9e60b9f8d164c9caae98cacca42c6bbbf289e1aabc82aeea268660",
+    "url": "/assets/character-expressions/shanghai-priya/deal-in.webp"
+  },
+  {
+    "id": "shanghai-priya",
+    "expression": "danger",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "68bc3958f6ad61ad27c4d38f5c7b044cf65b0705d8cf29fafe9f2266ffa7c255",
+    "url": "/assets/character-expressions/shanghai-priya/danger.webp"
+  },
+  {
+    "id": "shanghai-priya",
+    "expression": "call",
+    "width": 1024,
+    "height": 1536,
+    "sourceSha256": "dfc6fb709d14a4525c31bc8d9a53508da96288140cf8f4daa0df8701276a5fc1",
+    "url": "/assets/character-expressions/shanghai-priya/call.webp"
   },
   {
     "id": "tokyo-kai",
